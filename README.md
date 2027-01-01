@@ -43,5 +43,22 @@ An interactive Sales Performance Dashboard built using Microsoft Power BI to ana
 ## Dataset Attribution
 The dataset was obtained from Kaggle and is used for educational and portfolio purposes. Dataset ownership remains with its respective creator.
 
+## Dashboard Preview
+
+### Executive Overview
+![Executive Overview](executive-overview.png)
+
+### Product & Category Analysis
+![Product Analysis](product-analysis.png)
+
+### Regional Sales Analysis
+![Regional Analysis](regional-analysis.png)
+
+### Customer Analysis
+![Customer Analysis](customer-analysis.png)
+
+### Time & Trend Analysis
+![Time Trend Analysis](time-trend-analysis.png)
+
 ## Author
 Created as a Power BI portfolio project.
